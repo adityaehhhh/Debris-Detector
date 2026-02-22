@@ -34,7 +34,7 @@ The system processes a video feed (e.g., from satellites or simulations) to:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/adityatiwari-dev/space-debris-detection.git
+git clone https://github.com/adityaehhhh/space-debris-detection.git
 cd space-debris-detection
 2. Install Dependencies
 Make sure you have Python 3.7+ installed. Then run:
